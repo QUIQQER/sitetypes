@@ -12,7 +12,7 @@
 
 {if $this->getAttribute('content') != ""}
 <div class="control-content">
-    {$this->getAttribute('content')}
+    <div class="default-content">{$this->getAttribute('content')}</div>
     {$this->getType()}
 </div>
 {/if}
@@ -114,7 +114,7 @@
             {/if}
 
             {if $this->getAttribute('showContent')}
-            <div class="qui-control-childrenlist-authorTop-entry-content">
+            <div class="qui-control-childrenlist-authorTop-entry-content default-content">
                 {$Child->getAttribute('content')}
             </div>
             {/if}
