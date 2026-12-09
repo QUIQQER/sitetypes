@@ -24,15 +24,16 @@
     display: flex;
     flex-direction: column;
     overflow: hidden;
-    background: var(--qui-colors-surface-card);
-    border: var(--qui-border-width) var(--qui-border-style) var(--qui-border-color);
+    background: var(--qui-colors-surface-card, var(--_list-default-surface));
+    border: var(--qui-border-width, 1px) var(--qui-border-style, solid)
+        var(--qui-border-color, var(--_list-default-border));
     border-radius: var(--qui-radius-card);
-    box-shadow: var(--qui-shadow-card);
+    box-shadow: var(--qui-shadow-card, none);
 }
 
 /* keyboard focus: highlight the whole card when the inner link is focused */
 .qui-control-childrenlist-featuredCards-entry:focus-within {
-    outline: 2px solid var(--qui-colors-link);
+    outline: 2px solid var(--qui-colors-link, var(--_list-default-text));
     outline-offset: 2px;
 }
 
@@ -88,7 +89,7 @@
     align-items: center;
     flex-wrap: wrap;
     gap: 1rem;
-    color: var(--qui-colors-text-muted);
+    color: var(--_list-muted-text-color);
     font-size: 0.85rem;
 }
 
@@ -120,7 +121,7 @@
     align-items: center;
     flex-wrap: wrap;
     gap: 0.5em;
-    color: var(--qui-colors-text-muted);
+    color: var(--_list-muted-text-color);
     font-size: 0.75em;
     line-height: 1;
 }
@@ -138,7 +139,7 @@
 
 .qui-control-childrenlist-featuredCards-entry-short {
     margin: 0;
-    color: var(--qui-colors-text);
+    color: var(--qui-colors-text, var(--_list-default-text));
 }
 
 /* visual styling comes from the .btn-link component; only layout here */

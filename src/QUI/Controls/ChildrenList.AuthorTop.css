@@ -48,7 +48,7 @@ a.qui-control-childrenlist-authorTop-entry-imagelink {
 
 .qui-control-childrenlist-authorTop-entry-date {
     clear: both;
-    color: rgba(128, 128, 128, 0.75);
+    color: var(--_list-muted-text-color);
     font-size: 0.8em;
     margin: 0;
 }
@@ -63,7 +63,7 @@ a.qui-control-childrenlist-authorTop-entry-imagelink {
 /* ----------- FIX --------------- */
 
 .qui-control-childrenlist-authorTop-entry-imagelink {
-    border: 1px solid #EEEEEE;
+    border: 1px solid var(--_list-border);
     display: block;
     float: left;
     margin: 0;

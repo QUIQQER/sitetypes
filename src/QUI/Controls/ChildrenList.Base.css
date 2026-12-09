@@ -15,3 +15,16 @@
     --_title-size: var(--quiqqer-childrenlist-title-size,
         var(--_q-controlConf-titleSize, clamp(0.95rem, 0.8rem + 1.1cqi, 1.2rem)));
 }
+
+.qui-control-list {
+    --_list-default-surface: light-dark(#fff, #1c2128);
+    --_list-default-subtle: light-dark(#f5f5f5, #252c35);
+    --_list-default-border: light-dark(#ddd, #515c6a);
+    --_list-default-text: light-dark(#3b3b3a, #e5e7eb);
+
+    --_list-border: var(--qui-border-color, var(--_list-default-border));
+    --_list-surface-subtle: var(--qui-colors-surface-card-subtle, var(--_list-default-subtle));
+    --_list-muted-text-color: color-mix(in srgb,
+        var(--qui-colors-text-muted, light-dark(#8a8e93, #aeb7c2)) 60%,
+        var(--qui-colors-text, var(--_list-default-text)));
+}

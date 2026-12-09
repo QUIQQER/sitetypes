@@ -22,11 +22,12 @@
     /* pure theming layer: card surface, border and shadow; override per
        project with e.g. --quiqqer-childrenlist-cards-shadow: none; */
     --_background: var(--quiqqer-childrenlist-cards-background,
-        var(--qui-colors-surface-card));
+        var(--qui-colors-surface-card, var(--_list-default-surface)));
     --_border: var(--quiqqer-childrenlist-cards-border,
-        var(--qui-border-width) var(--qui-border-style) var(--qui-border-color));
+        var(--qui-border-width, 1px) var(--qui-border-style, solid)
+        var(--qui-border-color, var(--_list-default-border)));
     --_shadow: var(--quiqqer-childrenlist-cards-shadow,
-        var(--qui-shadow-card));
+        var(--qui-shadow-card, none));
 
     /* pure theming layer: content padding scales with the card width, since
        cqi is resolved where the variable is used (inside -entry-content) and
@@ -73,7 +74,7 @@
 
 /* keyboard focus: highlight the whole card when the inner link is focused */
 .qui-control-childrenlist-cards-entry:focus-within {
-    outline: 2px solid var(--qui-colors-link);
+    outline: 2px solid var(--qui-colors-link, var(--_list-default-text));
     outline-offset: 2px;
 }
 
@@ -95,7 +96,7 @@
     aspect-ratio: var(--_aspect);
     /* subtle surface so the image area reads as such even without an image
        or with only the icon fallback */
-    background: var(--qui-colors-surface-card-subtle);
+    background: var(--qui-colors-surface-card-subtle, var(--_list-default-subtle));
 }
 
 .qui-control-childrenlist-cards-entry-image img {
@@ -114,7 +115,7 @@
     align-items: center;
     justify-content: center;
     height: 100%;
-    color: var(--qui-colors-text-muted);
+    color: var(--_list-muted-text-color);
     font-size: var(--_icon-size);
     transition: transform 0.3s ease;
 }
@@ -141,7 +142,7 @@
     align-items: center;
     flex-wrap: wrap;
     gap: 1rem;
-    color: var(--qui-colors-text-muted);
+    color: var(--_list-muted-text-color);
     font-size: 0.85rem;
 }
 
@@ -171,7 +172,7 @@
     align-items: center;
     flex-wrap: wrap;
     gap: 0.5em;
-    color: var(--qui-colors-text-muted);
+    color: var(--_list-muted-text-color);
     font-size: var(--qui-fs-xs);
     line-height: 1;
 }
@@ -189,7 +190,7 @@
 
 .qui-control-childrenlist-cards-entry-short {
     margin: 0;
-    color: var(--qui-colors-text);
+    color: var(--qui-colors-text, var(--_list-default-text));
 }
 
 /* visual styling comes from the .btn-link component; only layout here */

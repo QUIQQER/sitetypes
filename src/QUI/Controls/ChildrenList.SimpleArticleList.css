@@ -6,7 +6,7 @@
 
 .qui-control-childrenlist-simpleArticleList {
     align-items: center;
-    border-bottom: 1px solid #eee;
+    border-bottom: 1px solid var(--_list-border);
     display: flex;
     flex-direction: row;
     font-size: 0.9em;
@@ -54,7 +54,7 @@ a.qui-control-childrenlist-simpleArticleList-link {
     font-size: 10px;
     line-height: 1em;
     margin-top: 0;
-    opacity: 0.6;
+    color: var(--_list-muted-text-color);
 }
 
 .qui-control-childrenlist-simpleArticleList-icon {

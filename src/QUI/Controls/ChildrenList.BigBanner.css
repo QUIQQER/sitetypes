@@ -21,7 +21,7 @@
 
 .qui-control-childrenlist-bigBanner-entry-content {
     bottom: 0;
-    color: var(--qui-childrenList-bigBanner-fontColor);
+    color: var(--qui-childrenList-bigBanner-fontColor, white);
     height: 100%;
     left: 0;
     position: absolute;

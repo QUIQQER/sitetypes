@@ -117,7 +117,7 @@
     }
 
     .qui-control-childrenlist-3er-entry {
-        border-bottom: 1px solid #eee;
+        border-bottom: 1px solid var(--_list-border);
         display: block;
         margin: 0;
         padding-bottom: 30px;
