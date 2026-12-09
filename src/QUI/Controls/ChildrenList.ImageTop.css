@@ -2,7 +2,7 @@
 .qui-control-childrenlist-imageTop {
     font-size: 0.9em;
     padding: 2em 0;
-    border-bottom: 1px solid #eee;
+    border-bottom: 1px solid var(--_list-border);
 }
 
 .qui-control-childrenlist-imageTop:first-child {

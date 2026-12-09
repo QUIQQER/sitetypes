@@ -1,9 +1,9 @@
 
 .qui-control-childrenlist-imageTopBorder-titleWrapper {
-    border-top: 1px solid #eee;
-    border-left: 1px solid #eee;
-    border-right: 1px solid #eee;
-    background: #eee;
+    border-top: 1px solid var(--_list-border);
+    border-left: 1px solid var(--_list-border);
+    border-right: 1px solid var(--_list-border);
+    background: var(--_list-surface-subtle);
     font-weight: 600;
     padding: 0 20px;
 }
@@ -18,7 +18,7 @@ h1.qui-control-childrenlist-imageTopBorder-titleWrapper-title {
 
 .qui-control-childrenlist-imageTopBorder-border {
     padding: 20px;
-    border: 1px solid #eee;
+    border: 1px solid var(--_list-border);
 }
 
 .qui-control-childrenlist-imageTopBorder h2 {
@@ -28,7 +28,7 @@ h1.qui-control-childrenlist-imageTopBorder-titleWrapper-title {
 .qui-control-childrenlist-imageTopBorder {
     font-size: 0.9em;
     padding: 1em 0;
-    border-bottom: 1px solid #eee;
+    border-bottom: 1px solid var(--_list-border);
 }
 
 .qui-control-childrenlist-imageTopBorder:first-child {

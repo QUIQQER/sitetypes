@@ -26,8 +26,7 @@
     left: var(--_textSearch-iconInlineSpace);
     top: 50%;
     transform: translateY(-50%);
-    color: var(--qui-colors-muted, #999);
-    opacity: 0.5;
+    color: var(--qui-colors-text-muted, currentColor);
     font-size: 1.25rem;
     text-align: center;
     pointer-events: none;
@@ -39,7 +38,7 @@
 }
 
 .qui-control-childrenlist__textSearch input:is(:hover, :focus) + .icon {
-    opacity: 1;
+    color: inherit;
 }
 
 /**
@@ -53,6 +52,10 @@
 }
 
 .btn.qui-control-childrenlist__tag {
+    --_tag-primary: var(--qui-colors-primary, var(--qui-color-primary, light-dark(#245782, #9bb9ed)));
+    --_tag-primary-contrast: var(--qui-colors-primary-contrast,
+        var(--qui-colors-primary--accent, light-dark(#fff, #15191f)));
+
     padding-block: 0.25rem;
     border-radius: 2rem;
     font-size: 0.85rem;
@@ -63,14 +66,14 @@
 
 .btn.qui-control-childrenlist__tag:is(:hover, :focus) {
     background-color: transparent;
-    color: var(--qui-colors-primary, var(--qui-color-primary));
+    color: var(--_tag-primary);
     border-color: currentColor;
 }
 
 .btn.qui-control-childrenlist__tag.active {
-    background-color: var(--qui-colors-primary, var(--qui-color-primary));
-    color: var(--qui-colors-primary--accent, #fff);
-    border-color: var(--qui-colors-primary, var(--qui-color-primary));
+    background-color: var(--_tag-primary);
+    color: var(--_tag-primary-contrast);
+    border-color: var(--_tag-primary);
 }
 
 .qui-control-childrenlist__status {

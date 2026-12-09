@@ -1,6 +1,6 @@
 .qui-control-childrenlist-advancedArticleList-wrapper {
     display: block;
-    border-bottom: 1px solid #eee;
+    border-bottom: 1px solid var(--_list-border);
     padding: 14px 0;
     float: none;
     clear: both;
@@ -52,14 +52,14 @@
 .qui-control-childrenlist-advancedArticleList-author {
     font-size: 10px;
     margin-top: 0;
-    opacity: 0.6;
+    color: var(--_list-muted-text-color);
     line-height: 1em;
 }
 
 .qui-control-childrenlist-advancedArticleList-time {
-    border-left: 5px solid #eee;
+    border-left: 5px solid var(--_list-border);
     padding: 0 10px;
-    color: #ccc;
+    color: var(--_list-muted-text-color);
     font-weight: 600;
     transition: 0.3s;
     margin-right: 10px;
@@ -81,8 +81,8 @@
 }
 
 .qui-control-childrenlist-advancedArticleList-wrapper:hover .qui-control-childrenlist-advancedArticleList-time {
-    color: #555;
-    border-color: #777;
+    color: inherit;
+    border-color: currentColor;
 }
 
 .qui-control-childrenlist-advancedArticleList-short {

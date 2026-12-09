@@ -6,9 +6,9 @@
 }
 
 .qui-control-childrenlist-cardRows-entry {
-    border-bottom: 2px solid #eee;
+    border-bottom: 2px solid var(--_list-border);
     margin-bottom: 3em;
-    background: #fafafa;
+    background: var(--_list-surface-subtle);
     padding-bottom: 20px;
     padding-top: 20px;
     transition: 0.3s all ease-in-out;
@@ -30,7 +30,7 @@
 }
 
 .qui-control-childrenlist-cardRows-entry:hover {
-    border-bottom: 2px solid #ddd;
+    border-bottom-color: var(--_list-muted-text-color);
 }
 
 /* hyphenate / word break */
@@ -57,7 +57,7 @@
 .qui-control-childrenlist-cardRows-entry-content-header-footprint {
     margin: 4px 0 0;
     font-size: 12px;
-    opacity: 0.5;
+    color: var(--_list-muted-text-color);
 }
 
 .qui-control-childrenlist-cardRows-entry-content-header-footprint > span {

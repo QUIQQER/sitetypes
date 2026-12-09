@@ -79,8 +79,8 @@
 }
 
 .qui-control-childrenlist-longFooter-entry-content-footer {
-    border-bottom: 1px solid #e5e5e5;
-    border-top: 1px solid #e5e5e5;
+    border-bottom: 1px solid var(--_list-border);
+    border-top: 1px solid var(--_list-border);
     display: block;
     align-items: center;
     line-height: 40px;
@@ -91,7 +91,7 @@
 
 .qui-control-childrenlist-longFooter-entry-content-footer-wrapper {
     display: inline;
-    color: #999;
+    color: var(--_list-muted-text-color);
     font-size: 12px;
     line-height: 12px;
 }
